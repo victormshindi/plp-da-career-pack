@@ -36,6 +36,3 @@ This project analyses 6,362,620 synthetic mobile-money transactions to examine f
 - [Student EDA and Board Report (A4)](https://github.com/victormshindi/plp-da-a4-student-eda-and-board-report)
 - [Pesapap Growth Analytics (A7)](https://github.com/victormshindi/plp-da-a7-pesapap-growth-analytics)
 
-## Note on LinkedIn
-
-The LinkedIn profile and capstone post links will be added after the account restriction is resolved and the post is published. This section is intentionally transparent rather than linking to an unavailable or invented post.
