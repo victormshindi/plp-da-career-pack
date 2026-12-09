@@ -42,3 +42,5 @@ The interviewer was a fellow PLP student. No specific formal feedback points hav
 ## 6. Overall reflection
 
 The mock interview was useful because it helped me recognise that understanding the technical work is not enough; I must also communicate it clearly. My next priority is to become more confident and structured when explaining analytical concepts and project findings.
+
+The link to the mock interview can be found in the README.md 
