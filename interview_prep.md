@@ -61,12 +61,3 @@ Use these as speaking guides. Keep the details accurate to your own experience a
 **Action:** I summarised the main metrics, compared fraud-labelled activity across transaction categories, evaluated the existing flag and prepared stakeholder-facing reports and a Looker Studio dashboard.
 
 **Result:** I produced a dashboard and written outputs that made the findings easier to review. I also recognised that I need to improve how concisely I explain the most important points verbally, which is an area I am actively practising.
-
-## Final interview reminders
-
-- Answer the question directly before adding detail.
-- Use a clear structure: **Point → Explanation → Example → Conclusion**.
-- For project questions, cover **Problem → Data → Tools → Method → Finding → Limitation**.
-- Explain technical terms in plain language.
-- State when data is synthetic and distinguish fraud-labelled records from confirmed real-world fraud.
-- Do not claim that an analysis was deployed in a live production environment.
